@@ -2,7 +2,7 @@
 * [事前準備](Preparation)
   * [インターネット環境](Preparation#network)
   * [パソコン](Preparation#network)
-  * [BaaS@rakuza 無料体験アカウント](Preparation#baasatrakuza)
+  * [BaaS@rakuza アカウント](Preparation#baasatrakuza)
   * [Monaca アカウント](Preparation#monaca)
 * [[スマホアプリ開発の歴史]]
 * [[Monacaとは]]
