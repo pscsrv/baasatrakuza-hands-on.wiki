@@ -1,1 +1,3 @@
-Welcome to the baasatrakuza-hands-on wiki!
+# BaaS@rakuza ハンズ・オンについて
+
+BaaS@rakuzaのハンズ・オンを実施するための説明になります。
