@@ -1,4 +1,5 @@
 # BaaS@rakuza ハンズ・オンについて
 
-BaaS@rakuzaを利用したアプリのハンズオンです。
-アプリ作成には事前に用意するものがあります。詳しくはこちらをご覧ください。
+BaaS@rakuzaを利用したアプリのハンズオンです。  
+アプリ作成には事前に用意するものがあります。  
+詳しくは[こちら](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/Preparation)をご覧ください。
