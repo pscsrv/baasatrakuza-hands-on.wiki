@@ -5,7 +5,7 @@
   * [Monaca アカウント](Preparation#monaca)
   * [BaaS@rakuza アカウント](Preparation#baasatrakuza)
   * [Android端末](Preparation#android-device)
-* [[スマホアプリ開発の歴史]]
 * [[Monacaとは]]
+  * [スマホアプリ開発の歴史]
 * [[BaaS@rakuzaとは]]
 * [[ハンズ・オンで作成するアプリの説明]]
