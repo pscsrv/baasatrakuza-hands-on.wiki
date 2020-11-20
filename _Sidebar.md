@@ -3,7 +3,7 @@
   * [インターネット環境](Preparation#インターネットに繋がる環境)
   * [パソコン](Preparation#network)
   * [Monaca アカウント](Preparation#monaca)
-　* [BaaS@rakuza アカウント](Preparation#baasatrakuza)
+  * [BaaS@rakuza アカウント](Preparation#baasatrakuza)
   * [Android端末](Preparation#android-device)
 * [[スマホアプリ開発の歴史]]
 * [[Monacaとは]]
