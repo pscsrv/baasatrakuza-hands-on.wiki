@@ -13,7 +13,6 @@ Monacaを使ってアプリを組むので、パソコンは必要です。
 
 ## Monacaアカウント
 
-## Githubアカウント
 
 ## BaaS@rakuza 無料体験申し込み
 
