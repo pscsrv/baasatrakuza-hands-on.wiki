@@ -1,4 +1,4 @@
-* [BaaS@rakuza ハンズ・オンについて](Home)
+* [(白)BaaS@rakuza ハンズ・オンについて](Home)
 
 * [(白)事前準備](Preparation)
   * [インターネット環境](Preparation#インターネットに繋がる環境)
