@@ -17,11 +17,11 @@ Monacaを使ってアプリを組むので、インターネットに接続さ�
 Monacaのアカウント登録を予め登録しておいてください。  
 アカウントのプランはFreeでハンズ・オンは実施できます。  
 
-1. Monacaサイトよりアカウント登録ページに進む
-
 ※2020-11-20現在
 
+1. Monacaサイトよりアカウント登録ページに進む
 
+![TOP](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account1.png)
 
 ## BaaS@rakuza 無料体験申し込み
 
