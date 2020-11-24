@@ -6,11 +6,11 @@
   * [Monaca アカウント](Preparation#monaca)
   * [BaaS@rakuza アカウント](Preparation#baasatrakuza)
   * [Android端末](Preparation#android-device)
-* [[(松)Monacaとは]]
-  * [[スマホアプリ開発の歴史]]
-  * [[HTML]]
-  * [[Javascript]]
-  * [[Monaca]]
+* [Monacaとは](monaca)
+  * [スマホアプリ開発の歴史](monaca#スマホアプリ開発の歴史)
+  * [HTML](monaca#html)
+  * [Javascript](monaca#javascript)
+  * [Monaca](monaca#monaca)
   * [[Cordova,Angular,OnsenUIについて]]
 * [[(白)BaaS@rakuzaとは]]
   * [[BaaSとは]]
