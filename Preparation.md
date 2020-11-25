@@ -17,10 +17,21 @@ Monacaを使ってアプリを組むので、インターネットに接続さ�
 Monacaアプリの登録と、BaaS@rakuza申込時に使います。  
 BaaS@rakuzaでは環境作成が完了しますと、お申込時のメールアドレス宛に接続先の情報が送付されます。
 
+## BaaS@rakuza 無料体験申し込み
+
+Monacaから利用するため、自分だけのBaaS@rakuza環境を作っておきます。
+
+[無料体験申し込みフォーム](https://www.raku-za.jp/reserve/psc/users/entry/index/bUM2dVAwWVN1WWd1Tm9JSmhMS2ZzV2dHaTJsMlNhL1dScjVTckxHL1gxckVzSlB2UzYvRnhxeVF1TEFveGxrWElXMXgwTHpid0lhNlJsRTRIdXdaK3c9PQ--) から申し込みをして下さい。
+
+※環境作成には２～３営業日かかります。
+
 ## Monacaアカウント
 
 Monacaのアカウント登録を予め登録しておいてください。  
-アカウントのプランはFreeでハンズ・オンは実施できます。  
+既にMonacaアカウントをお持ちの方はそれをご利用ください。
+まだアカウントをお持ちでない方は以下の手順よりMonacaのFreeアカウントを作成ください。
+
+ハンズ・オンはFreeプランのMonacaアカウントで実施できます。  
 
 ※2020-11-20現在
 
@@ -49,14 +60,6 @@ Monacaのアカウント登録を予め登録しておいてください。
 **8.ダッシュボードを表示する** 
 ![dashbord](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account8.png)
 上記画面が表示されればMonacaアカウントの登録は完了です。
-
-## BaaS@rakuza 無料体験申し込み
-
-Monacaから利用するため、自分だけのBaaS@rakuza環境を作っておきます。
-
-[無料体験申し込みフォーム](https://www.raku-za.jp/reserve/psc/users/entry/index/bUM2dVAwWVN1WWd1Tm9JSmhMS2ZzV2dHaTJsMlNhL1dScjVTckxHL1gxckVzSlB2UzYvRnhxeVF1TEFveGxrWElXMXgwTHpid0lhNlJsRTRIdXdaK3c9PQ--) から申し込みをして下さい。
-
-※環境作成には２～３営業日かかります。
 
 ## Android端末
 
