@@ -34,6 +34,22 @@ Monacaのアカウント登録を予め登録しておいてください。
 3. アカウント情報を入力してアカウントを登録する
 ![input](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account3.png)
 
+4. 確認メールを受け取る
+![sendmail](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account4.png)
+
+5. Freeプランを選択してトライアルを開始する
+![plan](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account5.png)
+
+6. Freeプランの商用利用の禁止に同意する
+![plancheck](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account6.png)
+
+7.トライアル開始とアカウント作成を完了する 
+![complete](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account7.png)
+
+8.ダッシュボードを表示する 
+![dashbord](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account8.png)
+上記画面が表示されればMonacaアカウントの登録は完了です。
+
 ## BaaS@rakuza 無料体験申し込み
 
 Monacaから利用するため、自分だけのBaaS@rakuza環境を作っておきます。
