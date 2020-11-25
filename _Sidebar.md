@@ -3,7 +3,7 @@
 * [事前準備](Preparation)
   * [インターネット環境](Preparation#インターネットに繋がる環境)
   * [パソコン](Preparation#network)
-  * [メールが受け取れるメールアドレス](Preparation#mailaddress)
+  * [メールアドレス](Preparation#mailaddress)
   * [BaaS@rakuza アカウント](Preparation#baasatrakuza)
   * [Monaca アカウント](Preparation#monaca)
   * [Android端末](Preparation#android-device)
