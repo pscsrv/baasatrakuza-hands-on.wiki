@@ -35,7 +35,10 @@ Monacaから利用するため、自分だけのBaaS@rakuza環境を作ってお
 
 [無料体験申し込みフォーム](https://www.raku-za.jp/reserve/psc/users/entry/index/bUM2dVAwWVN1WWd1Tm9JSmhMS2ZzV2dHaTJsMlNhL1dScjVTckxHL1gxckVzSlB2UzYvRnhxeVF1TEFveGxrWElXMXgwTHpid0lhNlJsRTRIdXdaK3c9PQ--) から申し込みをして下さい。
 
+※環境作成には２～３営業日かかります。
+
 ## Android端末
 
+今回作成したアプリの動作確認をするためのAndroid端末をご準備ください。
 
 
