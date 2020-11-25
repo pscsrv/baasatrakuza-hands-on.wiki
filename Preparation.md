@@ -43,7 +43,7 @@ Monacaのアカウント登録を予め登録しておいてください。
 **6. Freeプランの商用利用の禁止に同意する**
 ![plancheck](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account6.png)
 
-**7.トライアル開始とアカウント作成を完了する **
+**7. トライアル開始とアカウント作成を完了する**
 ![complete](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account7.png)
 
 **8.ダッシュボードを表示する** 
