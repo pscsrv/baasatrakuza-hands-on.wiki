@@ -1,3 +1,5 @@
+![](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/baas-logo.png)
+
 # BaaS@rakuza ハンズ・オンについて
 
 BaaS@rakuzaを利用したアプリのハンズオンです。  
