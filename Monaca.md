@@ -22,9 +22,11 @@
 | 年 | iPhone | Android端末 |
 |:--:|:--:|:--:|
 | 2007年 | Objective-C | - |
-| 2008年 | : | Java |
+| 2008年 | : | Java, C++ |
 | 2014年 | Objective-C, Swift | : |
-| 2017年 | : | Java, Kotlin |
+| 2017年 | : | Java, C++, Kotlin |
+
+**ここに掲載した言語は、代表的な言語のみ記載しております。**
 
 ### iPhoneの開発の歴史
 
@@ -36,47 +38,17 @@ iPhoneは2007年に初代が発売されました。iPhoneには `iOS` という
 *Objective-C のサンプル*
 
 ```objectivec
-NSString *objectId = @"object1";   // オブジェクトIDを指定します
+NSString* converted;
+NSDate* date = [NSDate date];
 
-// name 項目に対して前方一致条件を指定 ※ name LIKE "サンプル*"
-RKZSearchCondition *searchCondition1 = [RKZSearchCondition initWithSearchConditionType:RKZSearchConditionLikeBefore searchColumn:@"name" searchValueArray:[@[@"サンプル"]mutableCopy]];
+NSDateFormatter* formatter = [[NSDateFormatter alloc] init];
+formatter.locale = [[NSLocale alloc] initWithLocaleIdentifier:@"ja_JP"];
+[formatter setDateFormat:@"YYYY-MM-dd hh:mm:ss"];
+converted = [formatter stringFromDate:date];
 
-// short_name 項目に対して等価条件を指定 ※ short_name = "サンプル"
-RKZSearchCondition *searchCondition2 = [RKZSearchCondition initWithSearchConditionType:RKZSearchConditionEqual
-                                     searchColumn:@"short_name"
-                                   searchValueArray:[@[@"サンプル"]mutableCopy]];
-// 複数条件を指定
-NSMutableArray *searchConditions = [@[searchCondition1, searchCondition2]mutableCopy];
-
-// sort_no 項目の昇順を指定
-RKZSortCondition *sortCondition1 = [RKZSortCondition initWithSortType:RKZSortTypeAsc sortColumn:@"sort_no"];
-NSMutableArray *sortConditions = [@[sortCondition1]mutableCopy];
-
-// データオブジェクト データ取得
-[[RKZService sharedInstance]getDataList:objectId
-                   searchConditionArray:searchConditions 
-                   sortConditionArray:sortConditions
-                   withBlock:^(NSMutableArray *rkzObjectDataArray, RKZResponseStatus *responseStatus) {
-  if (responseStatus.isSuccess) {
-    // データオブジェクト データ取得成功
-    for (RKZObjectData *rkzObjectData in rkzObjectDataArray) {
-      // 成功時にはuserDataに登録内容が格納されて返却されます
-      NSLog(@"rkzObjectData.code          :%@", rkzObjectData.code);
-      NSLog(@"rkzObjectData.name          :%@", rkzObjectData.name);
-      NSLog(@"rkzObjectData.short_name      :%@", rkzObjectData.short_name);
-      NSLog(@"rkzObjectData.sort_no         :%@", rkzObjectData.sort_no);
-      NSLog(@"rkzObjectData.attributes['company'] :%@", rkzObjectData.attributes[@"company"]);
-      NSLog(@"rkzObjectData.attributes['hoge']  :%@", rkzObjectData.attributes[@"hoge"]);
-    }
-  } else {
-    // データオブジェクト データ取得失敗
-    // 失敗時にはresponseStatusにエラー情報が格納されて返却されます
-    NSLog(@"statusCode   :%@", @(responseStatus.statusCode));
-    NSLog(@"message    :%@", responseStatus.message);
-    NSLog(@"message    :%@", responseStatus.message);
-  }
-}];
+[formatter release];
 ```
+
 ### Swift (2014年〜)
 
 `Swift` は2014年のWWDCで発表されました。  
@@ -85,11 +57,45 @@ NSMutableArray *sortConditions = [@[sortCondition1]mutableCopy];
 *Swift のサンプル*
 
 ```swift
-Objective-Cと同じ奴貼るぞ！
+let date = Date()
+let df = DateFormatter()
+
+df.locale = Locale(identifier: "ja_JP")
+
+df.dateFormat = "YYYY-MM-dd hh:mm:ss"
+let converted = df.string(from: date)
 ```
 
 ### Android端末の開発の歴史
 
+`Android端末` とは、 Google社が2005年にAndroid社を買収した後、Googleが中心となって設立された企画団体「オープン・ハンドセット・アライアンス」より、2007年に発表された携帯電話用ソフトウェアのプラットフォーム `Android` を搭載した携帯端末を指します。  
+開発に採用されている `C++` は、Androidが `C` , `C++` で開発されているので、開発言語として採用されています。  
+`Java` が開発言語に採用された理由は、`Java` が当時幅広く利用されていた言語で開発者は新しい言語を習得する必要がなく、すんなりと開発が始められるからです。
+
+#### C++ (2008年〜)
+
+```c++
+CString SYSTEMTIMEToCString(SYSTEMTIME &systime)
+{
+    CString st_date = _T("yyyy'/'MM'/'dd");
+    CString st_time = _T("HH':'mm':'ss");
+    GetDateFormat(LOCALE_USER_DEFAULT, NULL, &systime, st_date, st_date.GetBuffer(), st_date.GetLength());
+    GetTimeFormat(LOCALE_USER_DEFAULT, NULL, &systime, st_time, st_time.GetBuffer(), st_time.GetLength());
+    st_date.ReleaseBuffer();
+    st_time.ReleaseBuffer();
+
+    CString st_datetime;
+    st_datetime.Format(_T("%s %s"), st_date, st_time);
+    return st_datetime;
+}
+```
+
 #### Java (2008年〜)
+
+```java
+Date date = new Date();
+SimpleDateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd hh:mm:ss");
+String strDate = dateFormat.format(date);
+```
 
 
