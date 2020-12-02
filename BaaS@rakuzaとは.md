@@ -1,4 +1,4 @@
-#BaaS@rakuzaとは
+# BaaS@rakuzaとは
 
 ### BaaSとは
 BaaSとは、Backend as a Serviceの略で、アプリケーションやシステムのバックエンド機能を提供するサービスです。  
