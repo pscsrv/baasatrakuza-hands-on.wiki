@@ -13,9 +13,9 @@
   * [Javascript](Monaca#javascript)
   * [Monaca](Monaca#monaca)
   * [[Cordova,Angular,OnsenUIについて]]
-* [BaaS@rakuzaとは](BaaS@rakuzaとは)
-  * [BaaSとは](BaaS@rakuzaとは#baas)
-  * [BaaS@rakuzaとは](BaaS@rakuzaとは#baasatrakuza)
+* [BaaS@rakuzaとは](#BaaS@rakuzaとは)
+  * [BaaSとは](#BaaSとは)
+  * [BaaS@rakuza](#BaaS@rakuza)
 * [[(松)ハンズ・オンで作成するアプリの説明]]
 * [[【実習】Monacaでアプリを作成]]
   * [[(白)BaaS@rakuzaの環境設定]]
