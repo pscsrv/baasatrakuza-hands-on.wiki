@@ -1,1 +1,0 @@
-©Peoplesoftware Corporation. All rights reserved.
