@@ -7,7 +7,7 @@ BaaSはスマートフォンアプリのサーバーサイド側アプリケー�
 
 ![baas](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/baas01.png)
 
-### BaaS@rakuzaとは
+### BaaS@rakuza
 BaaS@rakuzaは他のBaaSにはない特徴的な機能を有したピープルソフトウェアのBaaSです。
 
 ![baasatrakuza](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/baas02.png)
