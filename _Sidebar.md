@@ -13,7 +13,7 @@
   * [Javascript](Monaca#javascript)
   * [Monaca](Monaca#monaca)
   * [[Cordova,Angular,OnsenUIについて]]
-* [[(白)BaaS@rakuzaとは]]
+* [[BaaS@rakuzaとは]]
   * [[BaaSとは]]
   * [[BaaS@rakuzaとは]]
 * [[(松)ハンズ・オンで作成するアプリの説明]]
