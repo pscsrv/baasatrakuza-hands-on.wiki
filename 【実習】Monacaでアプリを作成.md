@@ -1,4 +1,4 @@
-#【実習】Monacaでアプリを作成
+# 【実習】Monacaでアプリを作成
 
 ### BaaS@rakuzaの環境設定
 BaaS@rakuzaでアプリに必要な設定を行っていきます。
