@@ -57,5 +57,5 @@
 
 11.以上で事前設定は終わりです。画像を増やす場合は上記9~10を繰り返してください。
 <div align="center">
-<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/baas-setting10.png" width="80%">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/baas-setting11.png" width="80%">
 </div>
