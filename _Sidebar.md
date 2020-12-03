@@ -18,7 +18,7 @@
   * [BaaS@rakuza](BaaS@rakuzaとは#BaaS@rakuza)
 * [[(松)ハンズ・オンで作成するアプリの説明]]
 * [【実習】Monacaでアプリを作成](【実習】Monacaでアプリを作成)
-  * [(白)BaaS@rakuzaの環境設定](【実習】Monacaでアプリを作成#BaaS@rakuzaの環境設定)
+  * [(白)BaaS@rakuzaの環境設定](BaaS@rakuzaの環境設定)
   * [(白)ソースをダウンロード](【実習】Monacaでアプリを作成#ソースをダウンロード)
   * [(白)ソースをMonacaにインポート](【実習】Monacaでアプリを作成#ソースをMonacaにインポート)
   * [(松)プラグインを有効化](【実習】Monacaでアプリを作成#プラグインを有効化)
