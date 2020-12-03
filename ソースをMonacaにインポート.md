@@ -10,7 +10,7 @@
 
 3. インポート方法にzipファイルを選択し、zipファイルを選択します。
 <div align="center">
-<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/source-import01.png" width="60%">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/source-import02.png" width="60%">
 </div>
 
 4. しばらくするとインポートしたプロジェクトが表示されます。
