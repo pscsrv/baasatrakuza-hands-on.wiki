@@ -7,7 +7,7 @@
   * [BaaS@rakuza アカウント](Preparation#baasatrakuza)
   * [Monaca アカウント](Preparation#monaca)
   * [Android端末](Preparation#android-device)
-* [Monacaとは](Monaca)
+* [[Monacaとは]]
   * [スマホアプリ開発の歴史](Monaca#スマホアプリ開発の歴史)
   * [HTML](Monaca#html)
   * [Javascript](Monaca#javascript)
