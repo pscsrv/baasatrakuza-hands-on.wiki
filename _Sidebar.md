@@ -12,7 +12,6 @@
   * [Monaca](Monacaとは#monaca)
   * [Web技術について](Monacaとは#web技術について)
   * [Cordova](Monacaとは#cordova)
-  * [Cordovaプラグイン](Monacaとは#cordovaプラグイン)
 * [BaaS@rakuzaとは](BaaS@rakuzaとは)
   * [BaaSとは](BaaS@rakuzaとは#BaaSとは)
   * [BaaS@rakuza](BaaS@rakuzaとは#BaaS@rakuza)
