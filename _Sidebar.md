@@ -16,7 +16,7 @@
 * [BaaS@rakuzaとは](BaaS@rakuzaとは)
   * [BaaSとは](BaaS@rakuzaとは#BaaSとは)
   * [BaaS@rakuza](BaaS@rakuzaとは#BaaS@rakuza)
-* [[(松)ハンズ・オンで作成するアプリの説明]]
+* [[ハンズ・オンで作成するアプリの説明]]
 * [【実習】Monacaでアプリを作成](【実習】Monacaでアプリを作成)
   * [BaaS@rakuzaの環境設定](BaaS@rakuzaの環境設定)
   * [ソースをMonacaにインポート](ソースをMonacaにインポート)
