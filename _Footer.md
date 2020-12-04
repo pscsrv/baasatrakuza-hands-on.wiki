@@ -1,1 +1,1 @@
-Copyright (c) people software corporation. All Rights Reserved.
+Copyright (c) PEOPLE SOFTWARE CORPORATION. All Rights Reserved.
