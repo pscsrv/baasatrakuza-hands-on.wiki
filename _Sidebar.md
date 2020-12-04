@@ -8,11 +8,10 @@
   * [Monaca アカウント](Preparation#monaca)
   * [Android端末](Preparation#android-device)
 * [[Monacaとは]]
-  * [スマホアプリ開発の歴史](Monaca#スマホアプリ開発の歴史)
-  * [HTML](Monaca#html)
-  * [Javascript](Monaca#javascript)
-  * [Monaca](Monaca#monaca)
-  * [[Cordova,Angular,OnsenUIについて]]
+  * [スマホアプリ開発の歴史](Monacaとは#スマホアプリ開発の歴史)
+  * [Monaca](Monacaとは#monaca)
+  * [Web技術について](Monacaとは#web技術について)
+  * [Cordova](Monacaとは#cordova)
 * [BaaS@rakuzaとは](BaaS@rakuzaとは)
   * [BaaSとは](BaaS@rakuzaとは#BaaSとは)
   * [BaaS@rakuza](BaaS@rakuzaとは#BaaS@rakuza)

@@ -36,7 +36,8 @@
 
 ## Monaca
 
-Monacaは、Web技術でアプリケーションを作成することができるプラットフォームです。
+Monacaは、Web技術でアプリケーションを作成することができるプラットフォームです。  
+Monacaを使えば、スマホアプリの歴史で紹介したような各種言語を使わず、Web技術だけでiPone・Androidのアプリが作成できます。
 
 * [Monacaサイト](https://ja.monaca.io/)
 
@@ -54,6 +55,25 @@ Web技術とは、インターネット上で文書や画像などを公開す�
     https://developer.mozilla.org/ja/docs/Web/JavaScript
 
 
+## Cordova
 
+Monacaで利用するWeb技術から、スマホの各機能（カメラやGPS、ネットワーク機能など）を操作するためのフレームワークです。Monacaでもこのフレームワークが中核で利用されています。
 
+* Cordova
+
+    https://cordova.apache.org/
+
+### Cordovaプラグイン
+
+Cordovaでは、Javascriptから呼び出すAPI群をプラグインという形式で提供しています。  
+カメラやGPSなど、スマホのデバイスへの命令もプラグインを通して行います。  
+BaaS@rakuzaの機能を簡単に利用するためのプラグインも用意されています。
+
+* Cordovaプラグイン
+
+    https://cordova.apache.org/plugins/
+
+* cordova-plugin-baasatrakuza
+
+    https://github.com/pscsrv/cordova-plugin-baasatrakuza
 
