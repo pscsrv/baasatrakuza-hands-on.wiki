@@ -1,7 +1,7 @@
 ### ソースをMonacaにインポート
 ハンズオン用のアプリソースをMonacaにインポートします。
 
-1. [こちら](https://github.com/pscsrv/baasatrakuza-hands-on/archive/monaca.zip)よりソースをダウンロードします。
+1. [こちら](https://github.com/pscsrv/baasatrakuza-hands-on/raw/main/archive/monaca.zip)よりソースをダウンロードします。
 
 2. インポートを選択し、プロジェクトのインポート画面を表示します。
 <div align="center">
