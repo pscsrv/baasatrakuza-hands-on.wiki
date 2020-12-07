@@ -1,4 +1,6 @@
-![](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/baas-logo.png)
+<div align="center">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/baas-logo.png" width="60%">
+</div>
 
 # BaaS@rakuza ハンズ・オンについて
 
