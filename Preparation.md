@@ -36,29 +36,44 @@ Monacaから利用するため、自分だけのBaaS@rakuza環境を作ってお
 ※2020-11-20現在
 
 **1. Monacaサイトよりアカウント登録ページに進む**
-
-![TOP](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account1.png)
+<div align="center">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account1.png" width="60%">
+</div>
 
 **2. ログイン画面にてアカウント作成をクリックする**
-![login](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account2.png)
+<div align="center">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account2.png" width="60%">
+</div>
 
 **3. アカウント情報を入力してアカウントを登録する**
-![input](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account3.png)
+<div align="center">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account3.png" width="60%">
+</div>
 
 **4. 確認メールを受け取る**
-![sendmail](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account4.png)
+<div align="center">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account4.png" width="60%">
+</div>
 
 **5. Freeプランを選択してトライアルを開始する**
-![plan](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account5.png)
+<div align="center">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account5.png" width="60%">
+</div>
 
 **6. Freeプランの商用利用の禁止に同意する**
-![plancheck](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account6.png)
+<div align="center">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account6.png" width="60%">
+</div>
 
 **7. トライアル開始とアカウント作成を完了する**
-![complete](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account7.png)
+<div align="center">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account7.png" width="60%">
+</div>
 
 **8.ダッシュボードを表示する** 
-![dashbord](https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account8.png)
+<div align="center">
+<img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/monaca-account8.png" width="60%">
+</div>
 上記画面が表示されればMonacaアカウントの登録は完了です。
 
 ## Android端末
