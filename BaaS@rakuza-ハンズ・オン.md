@@ -2,7 +2,7 @@
 <img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/baas-logo.png" width="60%">
 </div>
 
-# 1.BaaS@rakuza ハンズ・オンについて
+# BaaS@rakuza ハンズ・オン
 
 BaaS@rakuzaを利用したアプリのハンズオンです。  
 アプリ作成には事前に用意するものがあります。  
