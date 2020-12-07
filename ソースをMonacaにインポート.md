@@ -13,4 +13,6 @@
 <img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca/source-import02.png" width="60%">
 </div>
 
-4. しばらくするとインポートしたプロジェクトが表示されます。
+4. プロジェクト名に「BaaSAtRakuzaSample」を指定してインポートを実施します。
+
+5. しばらくするとインポートしたプロジェクトが表示されます。
