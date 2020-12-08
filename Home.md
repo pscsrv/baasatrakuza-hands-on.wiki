@@ -2,7 +2,7 @@
 <img src="https://github.com/pscsrv/baasatrakuza-hands-on/wiki/images/monaca_x_baas@rakuza.png">
 </div>
 
-### 1.Monaca x BaaS@rakuza ハンズ・オン
+### 1.BaaS@rakuza ハンズ・オン
 
 フロントエンドにMonaca、バックエンドにBaaS@rakuzaを利用したアプリ開発のハンズオンです。  
 
